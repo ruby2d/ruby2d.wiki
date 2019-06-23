@@ -30,6 +30,6 @@
 # Ideas
 
 - Bundle iOS/tvOS frameworks with gem? (See how big the `.gem` is)
-- Arch installation for MRuby ([Gitter](https://gitter.im/ruby2d/ruby2d?at=5ce8e1bd83ae782aeec8ac07)
+- Arch installation for MRuby ([Gitter](https://gitter.im/ruby2d/ruby2d?at=5ce8e1bd83ae782aeec8ac07))
 - Change resolutions after window show?
 - Set default values for viewport l_width/_height, check if they get updated on resize
