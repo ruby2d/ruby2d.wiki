@@ -1,0 +1,35 @@
+# Up next
+
+- Full screen and windowed at runtime
+- Direct draw, add render loop
+- Flip images, sprites (using S2D API)
+- Media anchor points, e.g. `Image.new('ship.png', anchor: :center)` (use S2D API)
+- Remove `build --all`
+- Hide/show cursor
+- Make sure opacity says same when color is updated (e.g. with color string)
+- Don’t update background every frame
+- File access check, exists and readable
+- [ruby2d.com] Add PowerShell to windows docs
+- Simplify setting fps, like `set fps: 30`, add to docs
+- Set icon (and in testcard)
+- Use S2D version of `SDL_GetBasePath()`
+- Use keyword arguments, test with MRuby 2.0
+- Add opacity to `new`
+- [ruby2d.com] Add `icon: image.png` to docs
+- [ruby2d.com] Add iOS and tvOS documentation
+- Add image flipping
+- Sprite color and opacity methods
+- Add minimum MRuby version ([issue](https://github.com/ruby2d/ruby2d/issues/130))
+- Sprite, have `play` return self ([Gitter](https://gitter.im/ruby2d/ruby2d?at=5cd3d445b149ca50985d9aac))
+- Return self on more objects, e.g. `Music.new('sound.wav').play`
+- Setters for Sprite, like `spr.time = `
+- Set window properties dynamically, like `fps_cap` for example
+- Optionally pass ticks to update, e.g. `update do |ticks|`
+- [ruby2d.com] More examples in docs, e.g. `image.rotate = 20`
+
+# Ideas
+
+- Bundle iOS/tvOS frameworks with gem? (See how big the `.gem` is)
+- Arch installation for MRuby ([Gitter](https://gitter.im/ruby2d/ruby2d?at=5ce8e1bd83ae782aeec8ac07)
+- Change resolutions after window show?
+- Set default values for viewport l_width/_height, check if they get updated on resize
