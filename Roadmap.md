@@ -41,6 +41,14 @@
   ```
 - Color can be assigned to objects ([see Gitter](https://gitter.im/ruby2d/ruby2d?at=5bdcc6810445e15fad141515))
 - [Sourav suggests](https://gitter.im/ruby2d/ruby2d?at=5ce0314f6366992a94de3c4e) looking for local Linux fonts here: `File.join(ENV['HOME'], %w(.local share fonts))`, ([more in Gitter](https://gitter.im/ruby2d/ruby2d?at=5ce79b2c0ac9852a952fa5b2))
+- Enforce types on `set` e.g. using `.to_s`; for example, these should pass:
+  ```
+  set title: :something
+  set title: %s(something)
+  set title: 'something'.intern
+  set title: 'something'.to_sym
+  set title: Hash
+  ```
 
 # Ideas
 
