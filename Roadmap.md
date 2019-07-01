@@ -31,6 +31,16 @@
 - Rename `highdpi` to `high_dpi`
 - Enhanced `colorize` with RGB, see @Souravgoswami's implementation
 - Screen shake
+- Fix formatted string in `S2D_SetText` ([see Gitter](https://gitter.im/ruby2d/ruby2d?at=5c19756df404331419304c00)), example:
+  ```
+  t = Text.new ""
+  
+  update do
+    t.text = "%s"
+  end
+  ```
+- Color can be assigned to objects ([see Gitter](https://gitter.im/ruby2d/ruby2d?at=5bdcc6810445e15fad141515))
+- [Sourav suggests](https://gitter.im/ruby2d/ruby2d?at=5ce0314f6366992a94de3c4e) looking for local Linux fonts here: `File.join(ENV['HOME'], %w(.local share fonts))`, ([more in Gitter](https://gitter.im/ruby2d/ruby2d?at=5ce79b2c0ac9852a952fa5b2))
 
 # Ideas
 
@@ -38,3 +48,9 @@
 - Arch installation for MRuby ([Gitter](https://gitter.im/ruby2d/ruby2d?at=5ce8e1bd83ae782aeec8ac07))
 - Change resolutions after window show?
 - Set default values for viewport l_width/_height, check if they get updated on resize
+- Window events ([see Gitter](https://gitter.im/ruby2d/ruby2d?at=5cba3dab8446a6023e43412a), example:
+  ```
+  on :window_close do
+    puts 'Shutting down!'
+  end
+  ```
