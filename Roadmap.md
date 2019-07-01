@@ -1,6 +1,7 @@
 # Up next
 
 - Full screen and windowed at runtime
+- Set window to full size of screen, e.g. `width: :screen_width, height: :screen_width`
 - Direct draw, add render loop
 - Flip images, sprites (using S2D API)
 - Media anchor points, e.g. `Image.new('ship.png', anchor: :center)` (use S2D API)
