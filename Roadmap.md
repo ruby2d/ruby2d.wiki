@@ -30,6 +30,7 @@
 - Shorthand for setting boolean attributes? e.g. `set :high_dpi` instead of `set high_dpi: true`
 - Rename `highdpi` to `high_dpi`
 - Enhanced `colorize` with RGB, see @Souravgoswami's implementation
+- Screen shake
 
 # Ideas
 
