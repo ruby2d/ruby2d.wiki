@@ -27,6 +27,8 @@
 - Set window properties dynamically, like `fps_cap` for example
 - Optionally pass ticks to update, e.g. `update do |ticks|`
 - [ruby2d.com] More examples in docs, e.g. `image.rotate = 20`
+- Shorthand for setting boolean attributes? e.g. `set :high_dpi` instead of `set high_dpi: true`
+- Rename `highdpi` to `high_dpi`
 
 # Ideas
 
