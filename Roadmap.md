@@ -50,6 +50,7 @@
   set title: Hash
   ```
 - Pixel class (useful for visualizations)
+- Fix for the RPI (probably a SDL2 GLES config bug, maybe we pre-compile and package with the gem)
 
 # Ideas
 
