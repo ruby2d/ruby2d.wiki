@@ -49,6 +49,7 @@
   set title: 'something'.to_sym
   set title: Hash
   ```
+- Pixel class (useful for visualizations)
 
 # Ideas
 
